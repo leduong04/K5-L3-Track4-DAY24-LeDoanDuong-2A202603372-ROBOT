@@ -15,7 +15,7 @@ True,1.8494744194581223,False,True,"{""fault"": ""lidar_jump"", ""onset"": 26.84
 True,1.8494744194581223,False,True,"{""fault"": ""lidar_jump"", ""onset"": 26.849474419458122}",0.0,5.0,1.8494744194581223,window,17025921253089332473,tuning
 False,35.0,True,False,"{""fault"": ""lidar_jump"", ""onset"": 14.999474419458126}",2.4,4.0,75.0,cusum,17025921253089332473,tuning
 True,2.649474419458123,False,True,"{""fault"": ""lidar_jump"", ""onset"": 27.649474419458123}",0.0,5.0,2.649474419458123,cusum,17025921253089332473,tuning
-,,,,"{""fault"": ""none"", ""onset"": null}",,4.0,,window,907780796947326947,eval
-,,,,"{""fault"": ""lidar_jump"", ""onset"": 26.853283061883864}",,4.0,,window,14059197631542958338,eval
-,,,,"{""fault"": ""gyro_drift"", ""onset"": 29.401455227737735}",,4.0,,window,9422824348211911329,eval
-,,,,"{""fault"": ""none"", ""onset"": null}",,4.0,,window,2994599984796892178,eval
+False,41.205635176737246,True,False,"{""fault"": ""none"", ""onset"": null}",0.0,4.0,71.20563517673725,window,907780796947326947,eval
+True,1.7294507694904269,False,True,"{""fault"": ""lidar_jump"", ""onset"": 26.853283061883864}",0.0,4.0,1.7294507694904269,window,14059197631542958338,eval
+True,10.072696558450566,False,True,"{""fault"": ""gyro_drift"", ""onset"": 29.401455227737735}",0.0,4.0,10.072696558450566,window,9422824348211911329,eval
+False,30.68037958109668,True,False,"{""fault"": ""none"", ""onset"": null}",0.0,4.0,60.68037958109668,window,2994599984796892178,eval

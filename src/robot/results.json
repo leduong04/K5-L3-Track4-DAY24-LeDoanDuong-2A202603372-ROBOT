@@ -1860,9 +1860,9 @@
         "dropped": 1
       }
     ],
-    "time": "2026-12-10T11:42:09.824237+07:00",
+    "time": "2026-12-10T12:05:59.599310+07:00",
     "solution_sha": "39377211a8ff",
-    "attempt": 1,
+    "attempt": 5,
     "prediction_sha": "12bdba236652"
   },
   "B": {
@@ -11931,9 +11931,9 @@
         "fde": 1.6274627435920088
       }
     ],
-    "time": "2026-12-10T11:46:18.920816+07:00",
+    "time": "2026-12-10T12:07:46.863379+07:00",
     "solution_sha": "39377211a8ff",
-    "attempt": 2,
+    "attempt": 6,
     "prediction_sha": "daaead417e36"
   },
   "C": {
@@ -12206,7 +12206,13 @@
         "diagnosis": {
           "fault": "none",
           "onset": null
-        }
+        },
+        "delay": 41.205635176737246,
+        "detected": false,
+        "delay_censored": true,
+        "false_alarms_per_min": 0.0,
+        "correct": false,
+        "loss": 71.20563517673725
       },
       {
         "seed": 14059197631542958338,
@@ -12216,7 +12222,13 @@
         "diagnosis": {
           "fault": "lidar_jump",
           "onset": 26.853283061883864
-        }
+        },
+        "delay": 1.7294507694904269,
+        "detected": true,
+        "delay_censored": false,
+        "false_alarms_per_min": 0.0,
+        "correct": true,
+        "loss": 1.7294507694904269
       },
       {
         "seed": 9422824348211911329,
@@ -12226,7 +12238,13 @@
         "diagnosis": {
           "fault": "gyro_drift",
           "onset": 29.401455227737735
-        }
+        },
+        "delay": 10.072696558450566,
+        "detected": true,
+        "delay_censored": false,
+        "false_alarms_per_min": 0.0,
+        "correct": true,
+        "loss": 10.072696558450566
       },
       {
         "seed": 2994599984796892178,
@@ -12236,12 +12254,18 @@
         "diagnosis": {
           "fault": "none",
           "onset": null
-        }
+        },
+        "delay": 30.68037958109668,
+        "detected": false,
+        "delay_censored": true,
+        "false_alarms_per_min": 0.0,
+        "correct": false,
+        "loss": 60.68037958109668
       }
     ],
-    "time": "2026-12-10T11:46:37.560511+07:00",
+    "time": "2026-12-10T12:07:58.424640+07:00",
     "solution_sha": "39377211a8ff",
-    "attempt": 1,
+    "attempt": 5,
     "prediction_sha": "a2de74392372"
   },
   "diagnose": {
@@ -12273,6 +12297,47 @@
         "seed": 2994599984796892178,
         "fault": "none",
         "onset": null
+      }
+    ]
+  },
+  "reveal": {
+    "time": "2026-12-10T11:47:07.301442+07:00",
+    "solution_sha": "39377211a8ff",
+    "attempt": 1,
+    "diagnosis_time": "2026-12-10T11:46:49.197084+07:00",
+    "rows": [
+      {
+        "seed": 907780796947326947,
+        "fault": {
+          "type": "wheel_slip",
+          "onset": 18.79436482326275,
+          "scale": 1.096434280093933
+        }
+      },
+      {
+        "seed": 14059197631542958338,
+        "fault": {
+          "type": "lidar_jump",
+          "onset": 25.123832292393438,
+          "jump": 0.15
+        }
+      },
+      {
+        "seed": 9422824348211911329,
+        "fault": {
+          "type": "gyro_drift",
+          "onset": 19.32875866928717,
+          "max_bias": 0.03,
+          "ramp_duration": 20.0
+        }
+      },
+      {
+        "seed": 2994599984796892178,
+        "fault": {
+          "type": "wheel_slip",
+          "onset": 29.31962041890332,
+          "scale": 1.131102394100456
+        }
       }
     ]
   }
